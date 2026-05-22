@@ -1,0 +1,6 @@
+{
+  "name": "Vocabulary Builder",
+  "description": "A feature-rich offline vocabulary builder with active recall flashcards, gamified levels, dynamic quizzes, and daily learn streaks to accelerate language learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
